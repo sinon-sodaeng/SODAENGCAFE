@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>댕댕 아지트</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+    background:#fff7fb;
+    font-family:'Jua',sans-serif;
+    color:#666;
+}
+
+.hero{
+    height:420px;
+    background:linear-gradient(135deg,#ffd8eb,#fff0f7);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:64px;
+    color:#ff79b6;
+}
+
+.profile-wrap{
+    text-align:center;
+    margin-top:-60px;
+}
+
+.profile{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    border:6px solid white;
+    background:#eee;
+    object-fit:cover;
+}
+
+.nickname{
+    font-size:36px;
+    color:#ff79b6;
+    margin-top:10px;
+}
+
+.desc{
+    color:#888;
+}
+
+.links{
+    max-width:900px;
+    margin:30px auto;
+    padding:0 20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.link-btn{
+    text-decoration:none;
+    color:#ff79b6;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.card{
+    max-width:1000px;
+    margin:25px auto;
+    background:white;
+    border-radius:24px;
+    padding:25px;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#ff79b6;
+    margin-bottom:15px;
+}
+
+.banner-image{
+    width:100%;
+    border-radius:16px;
+}
+
+.list{
+    display:grid;
+    gap:10px;
+}
+
+.item{
+    background:#fff3f9;
+    padding:14px;
+    border-radius:12px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:14px;
+}
+
+.footer{
+    text-align:center;
+    padding:40px;
+    color:#aaa;
+}
+
+@media(max-width:768px){
+    .hero h1{font-size:42px;}
+    .links{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <div>
+        <h1>🐶 댕댕 아지트 🐶</h1>
+        <p>소댕 팬카페 메인</p>
+    </div>
+</div>
+
+<div class="profile-wrap">
+    <img class="profile" src="프로필이미지주소.jpg">
+    <div class="nickname">소댕</div>
+    <div class="desc">방문해주셔서 감사합니다 💕</div>
+</div>
+
+<div class="links">
+    <a class="link-btn" href="https://example.com" target="_blank">📺 SOOP 방송국</a>
+    <a class="link-btn" href="https://example.com" target="_blank">🎥 유튜브</a>
+    <a class="link-btn" href="https://example.com" target="_blank">💌 팬심</a>
+</div>
+
+<div class="card">
+    <h2>🎀 6월 방셀 목록</h2>
+    <img class="banner-image" src="방셀이미지주소.jpg">
+</div>
+
+<div class="card">
+    <h2>🎁 진행중 이벤트</h2>
+    <div class="list">
+        <div class="item">출석 이벤트</div>
+        <div class="item">방송 시청 이벤트</div>
+        <div class="item">팬아트 이벤트</div>
+    </div>
+</div>
+
+<div class="card">
+    <h2>📢 공지사항</h2>
+    <div class="list">
+        <div class="item">카페 이용 규칙</div>
+        <div class="item">6월 방셀 일정</div>
+        <div class="item">이벤트 안내</div>
+    </div>
+</div>
+
+<div class="card">
+    <h2>📸 방송 캡쳐</h2>
+    <div class="gallery">
+        <img src="캡쳐1.jpg">
+        <img src="캡쳐2.jpg">
+        <img src="캡쳐3.jpg">
+    </div>
+</div>
+
+<div class="footer">
+댕댕 아지트
+</div>
+
+</body>
+</html>
